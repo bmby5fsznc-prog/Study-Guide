@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plant Cell Study Guide</title>
+    <script src="/_sdk/element_sdk.js"></script>
+    <style>
+      body {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "Georgia", serif;
+        background: #d4f1d4;
+        min-height: 100%;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 40px 20px;
+      }
+
+      .header {
+        text-align: center;
+        margin-bottom: 50px;
+        padding: 30px;
+        background: #ffffff;
+        border-radius: 20px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        border: 3px solid #7cb87c;
+      }
+
+      .header h1 {
+        color: #2d5f2d;
+        font-size: 48px;
+        margin: 0 0 10px 0;
+        font-weight: bold;
+      }
+
+      .header p {
+        color: #5a8f5a;
+        font-size: 20px;
+        margin: 0;
+        font-style: italic;
+      }
+
+      .organelle-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        margin-bottom: 40px;
+      }
+
+      .organelle-card {
+        background: #ffffff;
+        border-radius: 15px;
+        padding: 25px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        border: 2px solid #a8d5a8;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .organelle-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .organelle-image {
+        width: 100%;
+        height: 200px;
+        object-fit: contain;
+        margin-bottom: 20px;
+        border-radius: 10px;
+        background: #f8fdf8;
+        padding: 15px;
+      }
+
+      .organelle-title {
+        color: #2d5f2d;
+        font-size: 26px;
+        font-weight: bold;
+        margin: 0 0 15px 0;
+        border-bottom: 3px solid #7cb87c;
+        padding-bottom: 10px;
+      }
+
+      .organelle-function {
+        color: #3d6f3d;
+        font-size: 16px;
+        line-height: 1.6;
+        margin-bottom: 15px;
+      }
+
+      .organelle-importance {
+        background: #f0f9f0;
+        padding: 15px;
+        border-radius: 10px;
+        border-left: 4px solid #7cb87c;
+        margin-bottom: 15px;
+      }
+
+      .importance-label {
+        color: #2d5f2d;
+        font-weight: bold;
+        font-size: 14px;
+        margin-bottom: 5px;
+      }
+
+      .importance-text {
+        color: #4a7a4a;
+        font-size: 15px;
+        line-height: 1.5;
+        margin: 0;
+      }
+
+      .analogy {
+        background: #fff9e6;
+        padding: 15px;
+        border-radius: 10px;
+        border-left: 4px solid #d4a574;
+        font-style: italic;
+      }
+
+      .analogy-icon {
+        display: inline-block;
+        margin-right: 8px;
+        font-size: 18px;
+      }
+
+      .analogy-text {
+        color: #6b5d3f;
+        font-size: 15px;
+        line-height: 1.5;
+        margin: 0;
+      }
+
+      .footer {
+        text-align: center;
+        padding: 30px;
+        background: #ffffff;
+        border-radius: 15px;
+        margin-top: 40px;
+        border: 2px solid #a8d5a8;
+      }
+
+      .footer-text {
+        color: #5a8f5a;
+        font-size: 16px;
+        margin: 0;
+      }
+
+      @media (max-width: 768px) {
+        .header h1 {
+          font-size: 36px;
+        }
+
+        .header p {
+          font-size: 18px;
+        }
+
+        .organelle-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+    <style>
+      @view-transition {
+        navigation: auto;
+      }
+    </style>
+    <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+    <script src="https://cdn.tailwindcss.com" type="text/javascript"></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1 id="main-title">Plant Cell Organelles Study Guide</h1>
+        <p id="subtitle">
+          🌱 Understanding the Building Blocks of Plant Life 🌱
+        </p>
+      </div>
+      <div class="organelle-grid">
+        <!-- Nucleus -->
+        <div class="organelle-card">
+          <img
+            src="https://i.ibb.co/cK0JYHps/nucleus.png"
+            alt="Nucleus"
+            class="organelle-image"
+            onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';"
+          />
+          <h2 class="organelle-title">🧬 Nucleus</h2>
+          <p class="organelle-function">
+            <strong>Function:</strong> The control center of the cell that
+            stores DNA and coordinates cell activities like growth, metabolism,
+            and reproduction.
+          </p>
+          <div class="organelle-importance">
+            <div class="importance-label">WHY IT MATTERS:</div>
+            <p class="importance-text">
+              Without the nucleus, cells wouldn't know what to do! It contains
+              all the genetic instructions needed for the cell to function and
+              reproduce.
+            </p>
+          </div>
+          <div class="analogy">
+            <span class="analogy-icon">💡</span>
+            <p class="analogy-text">
+              It is like an office in a school - it holds all the important
+              information and directs everything that happens in the building.
+            </p>
+          </div>
+        </div>
+        <!-- Chloroplast -->
+        <div class="organelle-card">
+          <img
+            src="https://i.ibb.co/NdjzVmbM/chloroplast.png"
+            alt="Chloroplast"
+            class="organelle-image"
+            onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';"
+          />
+          <h2 class="organelle-title">☀️ Chloroplast</h2>
+          <p class="organelle-function">
+            <strong>Function:</strong> Performs photosynthesis by converting
+            sunlight, water, and carbon dioxide into glucose (food) and oxygen.
+          </p>
+          <div class="organelle-importance">
+            <div class="importance-label">WHY IT MATTERS:</div>
+            <p class="importance-text">
+              Chloroplasts are the reason plants are green and why they can make
+              their own food. They're essential for plant survival and produce
+              the oxygen we breathe.
+            </p>
+          </div>
+          <div class="analogy">
+            <span class="analogy-icon">💡</span>
+            <p class="analogy-text">
+              Think of it as a kitchen. There is sunlight and it cooks up food
+              for the entire plant.
+            </p>
+          </div>
+        </div>
+        <!-- Mitochondria -->
+        <div class="organelle-card">
+          <img
+            src="https://i.ibb.co/DPyqs6LP/mitochondria.png"
+            alt="Mitochondria"
+            class="organelle-image"
+            onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';"
+          />
+          <h2 class="organelle-title">⚡ Mitochondria</h2>
+          <p class="organelle-function">
+            <strong>Function:</strong> The powerhouse of the cell that breaks
+            down glucose to produce ATP (energy) through cellular respiration.
+          </p>
+          <div class="organelle-importance">
+            <div class="importance-label">WHY IT MATTERS:</div>
+            <p class="importance-text">
+              Mitochondria provide the energy needed for all cell activities.
+              Without them, cells couldn't perform essential functions like
+              growth and repair.
+            </p>
+          </div>
+          <div class="analogy">
+            <span class="analogy-icon">💡</span>
+            <p class="analogy-text">
+              Like an engine as it takes fuel (glucose) and converts it into
+              electricity (ATP) that powers the entire cell.
+            </p>
+          </div>
+        </div>
+        <!-- Vacuole -->
+        <div class="organelle-card">
+          <img
+            src="https://i.ibb.co/vxPbkP63/vacuole.png"
+            alt="Vacuole"
+            class="organelle-image"
+            onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';"
+          />
+          <h2 class="organelle-title">💧 Vacuole</h2>
+          <p class="organelle-function">
+            <strong>Function:</strong> A large storage compartment that holds
+            water, nutrients, and waste products. It also helps maintain cell
+            pressure.
+          </p>
+          <div class="organelle-importance">
+            <div class="importance-label">WHY IT MATTERS:</div>
+            <p class="importance-text">
+              The vacuole keeps plants firm and upright. When full of water, it
+              creates pressure that supports the plant structure. It also stores
+              important nutrients.
+            </p>
+          </div>
+          <div class="analogy">
+            <span class="analogy-icon">💡</span>
+            <p class="analogy-text">
+              Like a water tower and storage warehouse combined that holds and
+              keeps everything pressurized and standing tall!
+            </p>
+          </div>
+        </div>
+        <!-- Endoplasmic Reticulum -->
+        <div class="organelle-card">
+          <img
+            src="https://i.ibb.co/3YpdMbM8/er.png"
+            alt="Endoplasmic Reticulum"
+            class="organelle-image"
+            onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';"
+          />
+          <h2 class="organelle-title">🏭 Endoplasmic Reticulum (ER)</h2>
+          <p class="organelle-function">
+            <strong>Function:</strong> A network of membranes that synthesizes
+            proteins (rough ER) and lipids (smooth ER), and transports materials
+            throughout the cell.
+          </p>
+          <div class="organelle-importance">
+            <div class="importance-label">WHY IT MATTERS:</div>
+            <p class="importance-text">
+              The ER is like the cell's manufacturing and shipping department.
+              It makes essential molecules and ensures they get where they need
+              to go.
+            </p>
+          </div>
+          <div class="analogy">
+            <span class="analogy-icon">💡</span>
+            <p class="analogy-text">
+              It functions like a factory - it produces and builds products to
+              move them through the facility to their next destination.
+            </p>
+          </div>
+        </div>
+        <!-- Ribosome -->
+        <div class="organelle-card">
+          <img
+            src="https://i.ibb.co/3Y8J1KjQ/ribosome.png"
+            alt="Ribosome"
+            class="organelle-image"
+            onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';"
+          />
+          <h2 class="organelle-title">🔧 Ribosome</h2>
+          <p class="organelle-function">
+            <strong>Function:</strong> Tiny structures that read RNA
+            instructions and assemble amino acids into proteins needed for cell
+            structure and function.
+          </p>
+          <div class="organelle-importance">
+            <div class="importance-label">WHY IT MATTERS:</div>
+            <p class="importance-text">
+              Proteins are essential for almost everything in the cell!
+              Ribosomes are the protein-making machines that build these crucial
+              molecules.
+            </p>
+          </div>
+          <div class="analogy">
+            <span class="analogy-icon">💡</span>
+            <p class="analogy-text">
+              The Ribosomes can be thought as construction builders while the
+              amino acids are the building materials and mRNA is the blue print.
+            </p>
+          </div>
+        </div>
+        <!-- Golgi Apparatus -->
+        <div class="organelle-card">
+          <img
+            src="https://i.ibb.co/fdn3yc16/golgi.png"
+            alt="Golgi Apparatus"
+            class="organelle-image"
+            onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';"
+          />
+          <h2 class="organelle-title">📦 Golgi Apparatus</h2>
+          <p class="organelle-function">
+            <strong>Function:</strong> Modifies, packages, and sorts proteins
+            and lipids received from the ER, then ships them to their final
+            destinations.
+          </p>
+          <div class="organelle-importance">
+            <div class="importance-label">WHY IT MATTERS:</div>
+            <p class="importance-text">
+              The Golgi ensures that proteins are properly finished and sent to
+              the right place. It's essential for cell communication and
+              secretion.
+            </p>
+          </div>
+          <div class="analogy">
+            <span class="analogy-icon">💡</span>
+            <p class="analogy-text">
+              It acts like a post office as it receives packages, adds finishing
+              touches, labels them, and ships them to the correct address.
+            </p>
+          </div>
+        </div>
+        <!-- Cytoplasm -->
+        <div class="organelle-card">
+          <img
+            src="https://i.ibb.co/PGY0H22W/cytoplasm.png"
+            alt="Cytoplasm"
+            class="organelle-image"
+            onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';"
+          />
+          <h2 class="organelle-title">🌊 Cytoplasm</h2>
+          <p class="organelle-function">
+            <strong>Function:</strong> The gel-like fluid that fills the cell
+            and surrounds all organelles. It's where many chemical reactions
+            occur and provides a medium for organelles to move.
+          </p>
+          <div class="organelle-importance">
+            <div class="importance-label">WHY IT MATTERS:</div>
+            <p class="importance-text">
+              Cytoplasm holds everything together and provides the environment
+              where cellular processes happen.
+            </p>
+          </div>
+          <div class="analogy">
+            <span class="analogy-icon">💡</span>
+            <p class="analogy-text">
+              It is like air that fills up every room - it fills all the space,
+              allows things to move around, and is where every action takes
+              place.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="footer">
+        <p class="footer-text">
+          🌿 Read through these organelles and you'll understand the functions
+          of each part in the plant cell! 🌿
+        </p>
+      </div>
+    </div>
+    <script>
+      const defaultConfig = {
+        main_title: "Plant Cell Organelles Study Guide",
+        subtitle: "🌱 Understanding the Building Blocks of Plant Life 🌱",
+        background_color: "#d4f1d4",
+        card_color: "#ffffff",
+        primary_text_color: "#2d5f2d",
+        accent_color: "#7cb87c",
+        font_family: "Georgia",
+      };
+
+      const config = {};
+
+      async function onConfigChange(newConfig) {
+        const mainTitle = document.getElementById("main-title");
+        const subtitle = document.getElementById("subtitle");
+
+        if (mainTitle) {
+          mainTitle.textContent =
+            newConfig.main_title || defaultConfig.main_title;
+        }
+        if (subtitle) {
+          subtitle.textContent = newConfig.subtitle || defaultConfig.subtitle;
+        }
+
+        document.body.style.background =
+          newConfig.background_color || defaultConfig.background_color;
+        document.body.style.fontFamily = `${
+          newConfig.font_family || defaultConfig.font_family
+        }, serif`;
+
+        const cards = document.querySelectorAll(
+          ".organelle-card, .header, .footer"
+        );
+        cards.forEach((card) => {
+          card.style.background =
+            newConfig.card_color || defaultConfig.card_color;
+        });
+
+        const titles = document.querySelectorAll(
+          ".header h1, .organelle-title"
+        );
+        titles.forEach((title) => {
+          title.style.color =
+            newConfig.primary_text_color || defaultConfig.primary_text_color;
+        });
+
+        const borders = document.querySelectorAll(
+          ".header, .organelle-card, .organelle-title"
+        );
+        borders.forEach((element) => {
+          if (element.classList.contains("organelle-title")) {
+            element.style.borderBottomColor =
+              newConfig.accent_color || defaultConfig.accent_color;
+          } else {
+            element.style.borderColor =
+              newConfig.accent_color || defaultConfig.accent_color;
+          }
+        });
+      }
+
+      function mapToCapabilities(config) {
+        return {
+          recolorables: [
+            {
+              get: () =>
+                config.background_color || defaultConfig.background_color,
+              set: (value) => {
+                config.background_color = value;
+                window.elementSdk.setConfig({ background_color: value });
+              },
+            },
+            {
+              get: () => config.card_color || defaultConfig.card_color,
+              set: (value) => {
+                config.card_color = value;
+                window.elementSdk.setConfig({ card_color: value });
+              },
+            },
+            {
+              get: () =>
+                config.primary_text_color || defaultConfig.primary_text_color,
+              set: (value) => {
+                config.primary_text_color = value;
+                window.elementSdk.setConfig({ primary_text_color: value });
+              },
+            },
+            {
+              get: () => config.accent_color || defaultConfig.accent_color,
+              set: (value) => {
+                config.accent_color = value;
+                window.elementSdk.setConfig({ accent_color: value });
+              },
+            },
+          ],
+          borderables: [],
+          fontEditable: {
+            get: () => config.font_family || defaultConfig.font_family,
+            set: (value) => {
+              config.font_family = value;
+              window.elementSdk.setConfig({ font_family: value });
+            },
+          },
+          fontSizeable: undefined,
+        };
+      }
+
+      function mapToEditPanelValues(config) {
+        return new Map([
+          ["main_title", config.main_title || defaultConfig.main_title],
+          ["subtitle", config.subtitle || defaultConfig.subtitle],
+        ]);
+      }
+
+      if (window.elementSdk) {
+        window.elementSdk.init({
+          defaultConfig,
+          onConfigChange,
+          mapToCapabilities,
+          mapToEditPanelValues,
+        });
+      }
+    </script>
+    <script>
+      (function () {
+        function c() {
+          var b = a.contentDocument || a.contentWindow.document;
+          if (b) {
+            var d = b.createElement("script");
+            d.innerHTML =
+              "window.__CF$cv$params={r:'99d2214bb1e9a0fb',t:'MTc2MjkwOTYyMS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";
+            b.getElementsByTagName("head")[0].appendChild(d);
+          }
+        }
+        if (document.body) {
+          var a = document.createElement("iframe");
+          a.height = 1;
+          a.width = 1;
+          a.style.position = "absolute";
+          a.style.top = 0;
+          a.style.left = 0;
+          a.style.border = "none";
+          a.style.visibility = "hidden";
+          document.body.appendChild(a);
+          if ("loading" !== document.readyState) c();
+          else if (window.addEventListener)
+            document.addEventListener("DOMContentLoaded", c);
+          else {
+            var e = document.onreadystatechange || function () {};
+            document.onreadystatechange = function (b) {
+              e(b);
+              "loading" !== document.readyState &&
+                ((document.onreadystatechange = e), c());
+            };
+          }
+        }
+      })();
+    </script>
+  </body>
+</html>
